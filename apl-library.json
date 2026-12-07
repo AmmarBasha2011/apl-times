@@ -1,0 +1,20 @@
+{
+  "name": "times",
+  "package": "times",
+  "version": "1.0.0",
+  "title": "مكتبة times — مكتبة times للغة APL للغة APL",
+  "description": "مكتبة times للغة APL. كلمات عربية للغة APL تلف حزمة times.",
+  "entry": "times_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "times"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "times"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-times"
+}
