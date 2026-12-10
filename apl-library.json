@@ -3,7 +3,7 @@
  "package": "times",
  "version": "1.0.0",
  "title": "مكتبة times للغة APL",
- "description": "مكتبة times للغة APL. كلمات عربية للغة APL تلف حزمة times.",
+ "description": "تحويل الأوقات بين المناطق الزمنية بأسماء عربية: المحلي والعالمي.",
  "entry": "times_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
